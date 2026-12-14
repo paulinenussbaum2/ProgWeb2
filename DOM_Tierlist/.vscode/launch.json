@@ -1,0 +1,16 @@
+{
+    "configurations": [
+        {
+            "type": "chrome",
+            "name": "http://127.0.0.1:3000/tierlist.html",
+            "request": "launch",
+            "url": "http://127.0.0.1:3000/tierlist.html"
+        },
+        {
+            "type": "chrome",
+            "name": "http://127.0.0.1:3000/tier_list.html",
+            "request": "launch",
+            "url": "http://127.0.0.1:3000/tier_list.html"
+        }
+    ]
+}
